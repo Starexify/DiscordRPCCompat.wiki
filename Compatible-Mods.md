@@ -1,3 +1,6 @@
+✅ = Fully
+🟡 = Partially (Some songs may not be compatible)
+
 * ✅ [FNF: Hazelnuts](https://gamebanana.com/mods/571421)
 * ✅ [sussus-snowgus](https://gamebanana.com/mods/574357)
 * ✅ [IRN BRU](https://gamebanana.com/mods/574098)
@@ -6,3 +9,4 @@
 * ✅ [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366)
 * ✅ [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838)
 * ✅ [FNF Gooey Mix](https://gamebanana.com/mods/564105)
+* 🟡 [Indie Cross](https://gamebanana.com/mods/562444)
