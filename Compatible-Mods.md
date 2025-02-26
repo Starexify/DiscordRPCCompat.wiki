@@ -15,3 +15,4 @@
 | ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) |
 | ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) |
 | 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) |
+| ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) |
