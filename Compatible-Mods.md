@@ -1,3 +1,5 @@
+### Compatibility Legend
+
 * ✅ **Fully Compatible**
 * 🟡 **Partially Compatible** _(Some songs may not be compatible)_
 
