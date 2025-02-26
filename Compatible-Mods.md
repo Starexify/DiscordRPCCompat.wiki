@@ -1,12 +1,16 @@
-✅ = Fully
-🟡 = Partially (Some songs may not be compatible)
+* ✅ **Fully Compatible**
+* 🟡 **Partially Compatible** _(Some songs may not be compatible)_
 
-* ✅ [FNF: Hazelnuts](https://gamebanana.com/mods/571421)
-* ✅ [sussus-snowgus](https://gamebanana.com/mods/574357)
-* ✅ [IRN BRU](https://gamebanana.com/mods/574098)
-* ✅ [QT: Rewired](https://gamebanana.com/mods/566597)
-* ✅ [DOYLIAH](https://gamebanana.com/mods/546091)
-* ✅ [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366)
-* ✅ [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838)
-* ✅ [FNF Gooey Mix](https://gamebanana.com/mods/564105)
-* 🟡 [Indie Cross](https://gamebanana.com/mods/562444)
+| Compatibility | Mod |
+| --- | --- |
+| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) |
+| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) |
+| ✅ | [sussus-snowgus](https://gamebanana.com/mods/574357) |
+| ✅ | [IRN BRU](https://gamebanana.com/mods/574098) |
+| ✅ | [QT: Rewired](https://gamebanana.com/mods/566597) |
+| ✅ | [DOYLIAH](https://gamebanana.com/mods/546091) |
+| ✅ | [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366) |
+| ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) |
+| ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) |
+| 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) |
+
