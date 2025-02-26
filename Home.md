@@ -1,1 +1,8 @@
 ![DRPCLogo](https://github.com/Starexify/Starexify/blob/main/resources/DiscordRPCCompat/logo.png?raw=true)
+
+<details open>
+  <summary><a href="https://github.com/Starexify/DiscordRPCCompat/wiki"><strong>Discord RPC Compat Wiki</strong></a></summary>
+  <ul>
+    
+  </ul>
+</details>
