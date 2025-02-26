@@ -22,3 +22,4 @@
 | ✅ | [Zardy](https://gamebanana.com/mods/511633) |
 | ✅ | [Alien Hominid Revival](https://gamebanana.com/mods/551680) |
 | ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) |
+| ✅ | [Lotuscore](https://gamebanana.com/mods/543313) |
