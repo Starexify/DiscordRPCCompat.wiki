@@ -1,7 +1,7 @@
-### Compatibility Legend
-
 * ✅ **Fully Compatible**
 * 🟡 **Partially Compatible** _(Some songs may not be compatible)_
+
+### Mod Compatibility Table  
 
 | Compatibility | Mod |
 | --- | --- |
