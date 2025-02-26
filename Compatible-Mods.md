@@ -3,3 +3,4 @@
 * ✅ [IRN BRU](https://gamebanana.com/mods/574098)
 * ✅ [QT: Rewired](https://gamebanana.com/mods/566597)
 * ✅ [DOYLIAH](https://gamebanana.com/mods/546091)
+* ✅ [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366)
