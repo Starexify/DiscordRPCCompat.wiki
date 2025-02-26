@@ -4,3 +4,4 @@
 * ✅ [QT: Rewired](https://gamebanana.com/mods/566597)
 * ✅ [DOYLIAH](https://gamebanana.com/mods/546091)
 * ✅ [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366)
+* ✅ [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838)
