@@ -23,3 +23,4 @@
 | ✅ | [Alien Hominid Revival](https://gamebanana.com/mods/551680) |
 | ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) |
 | ✅ | [Lotuscore](https://gamebanana.com/mods/543313) |
+| ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) |
