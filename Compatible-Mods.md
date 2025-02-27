@@ -24,3 +24,4 @@
 | ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) |
 | ✅ | [Lotuscore](https://gamebanana.com/mods/543313) |
 | ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) |
+| ✅ | [Mind Games](https://gamebanana.com/mods/536766) |
