@@ -26,3 +26,4 @@
 | ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) |
 | ✅ | [Mind Games](https://gamebanana.com/mods/536766) |
 | ✅ | [Super Shaggy Mix-Up](https://gamebanana.com/mods/553647) |
+| ✅ | [FNF: SPOOKY MIX](https://gamebanana.com/mods/551727) |
