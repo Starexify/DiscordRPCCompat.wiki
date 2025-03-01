@@ -29,4 +29,4 @@
 | ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) | 1.1.0 |
 | ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) | V4.1.0 |
 | ✅ | [Snack Mix](https://gamebanana.com/mods/520881) | V1.1 |
-| 🟡 | [MODXOPP](https://gamebanana.com/mods/520881) | 0.1 |
+| ✅ | [MODXOPP](https://gamebanana.com/mods/578445) | 0.1 |
