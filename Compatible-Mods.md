@@ -14,7 +14,7 @@
 | ✅ | [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366) | |
 | ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) | |
 | ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) | |
-| 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) | |
+| 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) | V1.5 |
 | ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) | v1.0.2 |
 | ✅ | [Super Mario Bros. Funk Mix](https://gamebanana.com/mods/524950) | 2.6 |
 | ✅ | [BeepFunkin](https://gamebanana.com/mods/555753) | v0.1.1 |
