@@ -28,5 +28,5 @@
 | ✅ | [Super Shaggy Mix-Up](https://gamebanana.com/mods/553647) | |
 | ✅ | [FNF: SPOOKY MIX](https://gamebanana.com/mods/551727) | |
 | ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) | |
-| ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) | |
+| ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) | V4.1.0 |
 | ✅ | [Snack Mix](https://gamebanana.com/mods/520881) | V1.1 |
