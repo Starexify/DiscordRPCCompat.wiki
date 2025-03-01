@@ -20,7 +20,7 @@
 | ✅ | [BeepFunkin](https://gamebanana.com/mods/555753) | |
 | ✅ | [Files](https://gamebanana.com/mods/511420) | |
 | ✅ | [Zardy](https://gamebanana.com/mods/511633) | |
-| ✅ | [Alien Hominid Revival](https://gamebanana.com/mods/551680) | |
+| ✅ | [Alien Hominid Revival](https://gamebanana.com/mods/551680) | 0.1.0 |
 | ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) | |
 | ✅ | [Lotuscore](https://gamebanana.com/mods/543313) | lobus |
 | ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) | 1.0.1 |
