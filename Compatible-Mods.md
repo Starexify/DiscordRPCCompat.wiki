@@ -24,7 +24,7 @@
 | ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) | |
 | ✅ | [Lotuscore](https://gamebanana.com/mods/543313) | |
 | ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) | |
-| ✅ | [Mind Games](https://gamebanana.com/mods/536766) | |
+| ✅ | [Mind Games](https://gamebanana.com/mods/536766) | V1.0 |
 | ✅ | [Super Shaggy Mix-Up](https://gamebanana.com/mods/553647) | |
 | ✅ | [FNF: SPOOKY MIX](https://gamebanana.com/mods/551727) | 1.0.2 |
 | ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) | 1.1.0 |
