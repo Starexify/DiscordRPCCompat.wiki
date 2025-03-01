@@ -12,7 +12,7 @@
 | ✅ | [QT: Rewired](https://gamebanana.com/mods/566597) | |
 | ✅ | [DOYLIAH](https://gamebanana.com/mods/546091) | |
 | ✅ | [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366) | |
-| ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) | |
+| ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) | 2.2 |
 | ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) | 0.1.1 |
 | 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) | V1.5 |
 | ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) | v1.0.2 |
