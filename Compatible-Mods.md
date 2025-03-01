@@ -16,7 +16,7 @@
 | ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) | |
 | 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) | |
 | ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) | |
-| ✅ | [Super Mario Bros. Funk Mix](https://gamebanana.com/mods/524950) | |
+| ✅ | [Super Mario Bros. Funk Mix](https://gamebanana.com/mods/524950) | 2.6 |
 | ✅ | [BeepFunkin](https://gamebanana.com/mods/555753) | v0.1.1 |
 | ✅ | [Files](https://gamebanana.com/mods/511420) | 5.2 |
 | ✅ | [Zardy](https://gamebanana.com/mods/511633) | |
