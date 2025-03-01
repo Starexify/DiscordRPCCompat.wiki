@@ -5,7 +5,7 @@
 
 | Compatibility | Mod |  Version |
 | --- | --- | --- |
-| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) | Version 1.2 |
+| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) | 1.2 |
 | ✅ | [sussus-snowgus](https://gamebanana.com/mods/574357) | 1.0 |
 | ✅ | [IRN BRU](https://gamebanana.com/mods/574098) | |
 | ✅ | [QT: Rewired](https://gamebanana.com/mods/566597) | 1.0.1 |
@@ -29,3 +29,4 @@
 | ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) | 1.1.0 |
 | ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) | V4.1.0 |
 | ✅ | [Snack Mix](https://gamebanana.com/mods/520881) | V1.1 |
+| 🟡 | [MODXOPP](https://gamebanana.com/mods/520881) | 0.1 |
