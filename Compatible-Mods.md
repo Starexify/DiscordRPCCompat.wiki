@@ -22,7 +22,7 @@
 | ✅ | [Zardy](https://gamebanana.com/mods/511633) | |
 | ✅ | [Alien Hominid Revival](https://gamebanana.com/mods/551680) | |
 | ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) | |
-| ✅ | [Lotuscore](https://gamebanana.com/mods/543313) | |
+| ✅ | [Lotuscore](https://gamebanana.com/mods/543313) | lobus |
 | ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) | 1.0.1 |
 | ✅ | [Mind Games](https://gamebanana.com/mods/536766) | V1.0 |
 | ✅ | [Super Shaggy Mix-Up](https://gamebanana.com/mods/553647) | |
