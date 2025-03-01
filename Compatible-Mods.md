@@ -5,8 +5,7 @@
 
 | Compatibility | Mod |  Version |
 | --- | --- | --- |
-| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) | |
-| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) | |
+| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) | Version 1.2 |
 | ✅ | [sussus-snowgus](https://gamebanana.com/mods/574357) | 1.0 |
 | ✅ | [IRN BRU](https://gamebanana.com/mods/574098) | |
 | ✅ | [QT: Rewired](https://gamebanana.com/mods/566597) | 1.0.1 |
