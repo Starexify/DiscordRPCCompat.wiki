@@ -18,7 +18,7 @@
 | ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) | |
 | ✅ | [Super Mario Bros. Funk Mix](https://gamebanana.com/mods/524950) | |
 | ✅ | [BeepFunkin](https://gamebanana.com/mods/555753) | |
-| ✅ | [Files](https://gamebanana.com/mods/511420) | |
+| ✅ | [Files](https://gamebanana.com/mods/511420) | 5.2 |
 | ✅ | [Zardy](https://gamebanana.com/mods/511633) | |
 | ✅ | [Alien Hominid Revival](https://gamebanana.com/mods/551680) | 0.1.0 |
 | ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) | |
