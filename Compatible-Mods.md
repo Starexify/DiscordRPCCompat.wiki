@@ -29,3 +29,4 @@
 | ✅ | [FNF: SPOOKY MIX](https://gamebanana.com/mods/551727) |
 | ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) |
 | ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) |
+| ✅ | [Snack Mix](https://gamebanana.com/mods/520881) |
