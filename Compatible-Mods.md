@@ -31,3 +31,4 @@
 | ✅ | [Snack Mix](https://gamebanana.com/mods/520881) | V1.1 |
 | ✅ | [MODXOPP](https://gamebanana.com/mods/578445) | 0.1 |
 | ✅ | [VS Whitty Definitive Edition](https://gamebanana.com/mods/578564) | V1 |
+| ✅ | [My Streets](https://gamebanana.com/mods/581159) | |
