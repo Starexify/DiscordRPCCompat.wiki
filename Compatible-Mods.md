@@ -3,32 +3,33 @@
 
 ### Mod Compatibility Table
 
-| Compatibility | Mod |  Version |
-| --- | --- | --- |
-| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) | 1.2 |
-| ✅ | [sussus-snowgus](https://gamebanana.com/mods/574357) | 1.0 |
-| ✅ | [IRN BRU](https://gamebanana.com/mods/574098) | |
-| ✅ | [QT: Rewired](https://gamebanana.com/mods/566597) | 1.0.1 |
-| ✅ | [DOYLIAH](https://gamebanana.com/mods/546091) | 0.1.1 |
-| ✅ | [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366) | v4.1 |
-| ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) | 2.3 |
-| ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) | 0.1.1 |
-| 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) | V1.5 |
-| ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) | v1.0.2 |
-| ✅ | [Super Mario Bros. Funk Mix](https://gamebanana.com/mods/524950) | 2.6 |
-| ✅ | [BeepFunkin](https://gamebanana.com/mods/555753) | v0.1.1 |
-| ✅ | [Files](https://gamebanana.com/mods/511420) | 5.2 |
-| ✅ | [Zardy](https://gamebanana.com/mods/511633) | |
-| ✅ | [Alien Hominid Revival](https://gamebanana.com/mods/551680) | 0.1.0 |
-| ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) | |
-| ✅ | [Lotuscore](https://gamebanana.com/mods/543313) | lobus |
-| ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) | 1.0.1 |
-| ✅ | [Mind Games](https://gamebanana.com/mods/536766) | V1.0 |
-| ✅ | [Super Shaggy Mix-Up](https://gamebanana.com/mods/553647) | 2 |
-| ✅ | [FNF: SPOOKY MIX](https://gamebanana.com/mods/551727) | 1.0.2 |
-| ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) | 1.1.0 |
-| ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) | V4.1.0 |
-| ✅ | [Snack Mix](https://gamebanana.com/mods/520881) | V1.1 |
-| ✅ | [MODXOPP](https://gamebanana.com/mods/578445) | 0.1 |
-| ✅ | [VS Whitty Definitive Edition](https://gamebanana.com/mods/578564) | V1 |
-| ✅ | [My Streets](https://gamebanana.com/mods/581159) | |
+| Compatibility | Mod |  Version | Remark |
+| --- | --- | --- | --- |
+| ✅ | [FNF: Hazelnuts](https://gamebanana.com/mods/571421) | 1.2 | |
+| ✅ | [sussus-snowgus](https://gamebanana.com/mods/574357) | 1.0 | |
+| ✅ | [IRN BRU](https://gamebanana.com/mods/574098) | | |
+| ✅ | [QT: Rewired](https://gamebanana.com/mods/566597) | 1.0.1 | |
+| ✅ | [DOYLIAH](https://gamebanana.com/mods/546091) | 0.1.1 | |
+| ✅ | [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366) | v4.1 | |
+| ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) | 2.3 | |
+| ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) | 0.1.1 | |
+| 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) | V1.5 | |
+| ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) | v1.0.2 | |
+| ✅ | [Super Mario Bros. Funk Mix](https://gamebanana.com/mods/524950) | 2.6 | |
+| ✅ | [BeepFunkin](https://gamebanana.com/mods/555753) | v0.1.1 | |
+| ✅ | [Files](https://gamebanana.com/mods/511420) | 5.2 | |
+| ✅ | [Zardy](https://gamebanana.com/mods/511633) | | |
+| ✅ | [Alien Hominid Revival](https://gamebanana.com/mods/551680) | 0.1.0 | |
+| ✅ | [Mid-fight Masses](https://gamebanana.com/mods/516366) | | |
+| ✅ | [Lotuscore](https://gamebanana.com/mods/543313) | lobus | |
+| ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) | 1.0.1 | |
+| ✅ | [Mind Games](https://gamebanana.com/mods/536766) | V1.0 | |
+| ✅ | [Super Shaggy Mix-Up](https://gamebanana.com/mods/553647) | 2 | |
+| ✅ | [FNF: SPOOKY MIX](https://gamebanana.com/mods/551727) | 1.0.2 | |
+| ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) | 1.1.0 | |
+| ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) | V4.1.0 | |
+| ✅ | [Snack Mix](https://gamebanana.com/mods/520881) | V1.1 | |
+| ✅ | [MODXOPP](https://gamebanana.com/mods/578445) | 0.1 | |
+| ✅ | [VS Whitty Definitive Edition](https://gamebanana.com/mods/578564) | V1 | |
+| ✅ | [My Streets](https://gamebanana.com/mods/581159) | | |
+| 🟡 | [Smoke 'Em Out Struggle - V-Slice Edition](https://gamebanana.com/mods/581319) | | Will use the album from Smoke 'Em Out Struggle since they interfere with eachother from the names |
