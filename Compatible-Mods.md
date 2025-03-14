@@ -11,7 +11,7 @@
 | ✅ | [QT: Rewired](https://gamebanana.com/mods/566597) | 1.0.1 | |
 | ✅ | [DOYLIAH](https://gamebanana.com/mods/546091) | 0.1.1 | |
 | ✅ | [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366) | v4.1 | |
-| ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) | 2.3 | |
+| ✅ | [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) | 2.3H3 | |
 | ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) | 0.1.1 | |
 | 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) | V1.5 | |
 | ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) | v1.0.2 | |
@@ -32,4 +32,4 @@
 | ✅ | [MODXOPP](https://gamebanana.com/mods/578445) | 0.1 | |
 | ✅ | [VS Whitty Definitive Edition](https://gamebanana.com/mods/578564) | V1 | |
 | ✅ | [My Streets](https://gamebanana.com/mods/581159) | | |
-| 🟡 | [Smoke 'Em Out Struggle - V-Slice Edition](https://gamebanana.com/mods/581319) | | Will use the album from Smoke 'Em Out Struggle since they interfere with eachother from the names |
+| ✅ | [Smoke 'Em Out Struggle - V-Slice Edition](https://gamebanana.com/mods/581319) | | |
