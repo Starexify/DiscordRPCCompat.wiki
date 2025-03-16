@@ -34,3 +34,4 @@
 | ✅ | [My Streets](https://gamebanana.com/mods/581159) | | |
 | ✅ | [Smoke 'Em Out Struggle - V-Slice Edition](https://gamebanana.com/mods/581319) | | |
 | ✅ | [Tomato Funkin': DEMO](https://gamebanana.com/mods/581568) | v0.1.0 | |
+| ✅ | [VS Annie OC Week](https://gamebanana.com/mods/581568) | 1.0 | |
