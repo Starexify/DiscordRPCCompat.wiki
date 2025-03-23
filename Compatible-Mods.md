@@ -37,3 +37,4 @@
 | ✅ | [VS Annie OC Week](https://gamebanana.com/mods/581764) | 1.5 | |
 | ✅ | [Pico (Chill Mix)](https://gamebanana.com/mods/569584) | 1.0 | |
 | ✅ | [Vs Matt](https://gamebanana.com/mods/511270) | | |
+| ✅ | [Vs Chemi](https://gamebanana.com/mods/583423) | 0.1 | |
