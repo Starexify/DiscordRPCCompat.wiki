@@ -29,12 +29,12 @@
 | ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) | 1.1.0 | |
 | ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) | V4.1.0 | |
 | ✅ | [Snack Mix](https://gamebanana.com/mods/520881) | V1.1 | |
-| ✅ | [MODXOPP](https://gamebanana.com/mods/578445) | 0.1 | |
+| ✅ | [MODXOPP](https://gamebanana.com/mods/578445) | 1.5 | |
 | ✅ | [VS Whitty Definitive Edition](https://gamebanana.com/mods/578564) | V1 | |
 | ✅ | [My Streets](https://gamebanana.com/mods/581159) | | |
 | ✅ | [Smoke 'Em Out Struggle - V-Slice Edition](https://gamebanana.com/mods/581319) | | |
 | ✅ | [Tomato Funkin': DEMO](https://gamebanana.com/mods/581568) | v0.1.1 | |
-| ✅ | [VS Annie OC Week](https://gamebanana.com/mods/581764) | 1.5 | |
+| ✅ | [VS Annie OC Week](https://gamebanana.com/mods/581764) | 1.3 | |
 | ✅ | [Pico (Chill Mix)](https://gamebanana.com/mods/569584) | 1.0 | |
 | ✅ | [Vs Matt](https://gamebanana.com/mods/511270) | | |
 | ✅ | [Vs Chemi](https://gamebanana.com/mods/583423) | 0.1 | |
