@@ -39,3 +39,4 @@
 | ✅ | [Vs Matt / Wiik3+](https://gamebanana.com/mods/511270) | | Contains both original vs Matt and Wiik3+ |
 | ✅ | [Vs Chemi](https://gamebanana.com/mods/583423) | 0.1 | |
 | ✅ | [Dynamics Low Effort](https://gamebanana.com/mods/535374) | 1.3 | |
+| ✅ | [vs Sky](https://gamebanana.com/mods/516067) | 1.4.0 | |
