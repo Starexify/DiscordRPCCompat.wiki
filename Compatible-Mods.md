@@ -38,3 +38,4 @@
 | ✅ | [Pico (Chill Mix)](https://gamebanana.com/mods/569584) | 1.0 | |
 | ✅ | [Vs Matt / Wiik3+](https://gamebanana.com/mods/511270) | | Contains both original vs Matt and Wiik3+ |
 | ✅ | [Vs Chemi](https://gamebanana.com/mods/583423) | 0.1 | |
+| ✅ | [Dynamics Low Effort](https://gamebanana.com/mods/535374) | 1.3 | |
