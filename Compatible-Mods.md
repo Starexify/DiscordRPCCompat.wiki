@@ -41,3 +41,4 @@
 | ✅ | [Dynamics Low Effort](https://gamebanana.com/mods/535374) | 1.3 | |
 | ✅ | [vs Sky](https://gamebanana.com/mods/516067) | 1.4.0 | |
 | ✅ | [Pandora Project: Blue Drive](https://gamebanana.com/mods/584679) | | |
+| ✅ | [High Beta/Live Vocal](https://gamebanana.com/mods/573160) | | |
