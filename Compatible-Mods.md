@@ -25,7 +25,7 @@
 | ✅ | [Deep Sea Date](https://gamebanana.com/mods/518700) | 1.0.1 | |
 | ✅ | [Mind Games](https://gamebanana.com/mods/536766) | V1.0 | |
 | ✅ | [Super Shaggy Mix-Up](https://gamebanana.com/mods/553647) | 2 | |
-| ✅ | [FNF: SPOOKY MIX](https://gamebanana.com/mods/551727) | 1.0.2 | |
+| ✅ | [FNF: SPOOKY MIX](https://gamebanana.com/mods/551727) | 1.1.0 | |
 | ✅ | [fun!Fucks](https://gamebanana.com/mods/528284) | 1.1.0 | |
 | ✅ | [Lil Buddies](https://gamebanana.com/mods/529413) | V4.1.0 | |
 | ✅ | [Snack Mix](https://gamebanana.com/mods/520881) | V1.1 | |
