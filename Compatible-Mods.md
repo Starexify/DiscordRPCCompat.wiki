@@ -39,7 +39,7 @@
 | ✅ | [Vs Matt / Wiik3+](https://gamebanana.com/mods/511270) | | Contains both original vs Matt and Wiik3+ |
 | ✅ | [Vs Chemi](https://gamebanana.com/mods/583423) | 0.1 | |
 | ✅ | [Dynamics Low Effort](https://gamebanana.com/mods/535374) | 1.3 | |
-| ✅ | [vs Sky](https://gamebanana.com/mods/516067) | 1.4.0 | |
+| ✅ | [vs Sky](https://gamebanana.com/mods/516067) | 1.4.1 | |
 | ✅ | [Pandora Project: Blue Drive](https://gamebanana.com/mods/584679) | | |
 | ✅ | [High Beta/Live Vocal](https://gamebanana.com/mods/573160) | | |
 | ✅ | [FNF Neo](https://gamebanana.com/mods/587140) | 1.1.0 | |
