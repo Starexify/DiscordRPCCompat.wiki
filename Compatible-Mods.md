@@ -44,3 +44,4 @@
 | ✅ | [High Beta/Live Vocal](https://gamebanana.com/mods/573160) | | |
 | ✅ | [FNF Neo](https://gamebanana.com/mods/587140) | 1.1.0 | |
 | ✅ | [Vs. ADA_Funni](https://gamebanana.com/mods/587176) | 1.0.0 | |
+| ✅ | [Kace 1Shot](https://gamebanana.com/mods/587268) | | |
