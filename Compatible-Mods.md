@@ -45,3 +45,4 @@
 | ✅ | [FNF Neo](https://gamebanana.com/mods/587140) | 1.3.0 | |
 | ✅ | [Vs. ADA_Funni](https://gamebanana.com/mods/587176) | 1.0.0 | |
 | ✅ | [Kace 1Shot](https://gamebanana.com/mods/587268) | | |
+| ✅ | [VS Cassette Girl](https://gamebanana.com/mods/512420) | 1.5 | |
