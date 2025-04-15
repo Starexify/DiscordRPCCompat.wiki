@@ -47,3 +47,4 @@
 | ✅ | [Kace 1Shot](https://gamebanana.com/mods/587268) | | |
 | ✅ | [VS Cassette Girl](https://gamebanana.com/mods/512420) | 1.5 | |
 | ✅ | [VS TABI REVIVAL](https://gamebanana.com/mods/587524) | | |
+| ✅ | [Vs. Allegro Re-Quantised](https://gamebanana.com/mods/588538) | | |
