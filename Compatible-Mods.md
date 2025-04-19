@@ -50,3 +50,4 @@
 | ✅ | [Vs. Allegro Re-Quantised](https://gamebanana.com/mods/588538) | | |
 | ✅ | [Nuts & Dolts: Another Chronoflow Oneshot](https://gamebanana.com/mods/587498) | | |
 | ✅ | [TWIDDLEFINGER](https://gamebanana.com/mods/588919) | v1.1 | |
+| ✅ | [Nuts & Dolts: Another Chronoflow Oneshot](https://gamebanana.com/mods/587498) | Version 1.01 | |
