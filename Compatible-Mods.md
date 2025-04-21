@@ -51,3 +51,4 @@
 | ✅ | [Nuts & Dolts: Another Chronoflow Oneshot](https://gamebanana.com/mods/587498) | | |
 | ✅ | [TWIDDLEFINGER](https://gamebanana.com/mods/588919) | v1.1 | |
 | ✅ | [Nuts & Dolts: Another Chronoflow Oneshot](https://gamebanana.com/mods/587498) | 1.01 | |
+| ✅ | [Shiver](https://gamebanana.com/mods/585330) | 1.0.1 | |
