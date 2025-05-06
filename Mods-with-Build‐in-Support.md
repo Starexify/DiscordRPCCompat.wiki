@@ -1,0 +1,5 @@
+### Table of V-Slice Mods with Discord RPC Built-in Support
+
+| Mod |  Version |
+| --- | --- |
+| [Smoke 'Em Out Struggle](https://gamebanana.com/mods/511838) | Since 3.0.4 |
