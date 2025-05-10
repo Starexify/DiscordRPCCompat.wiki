@@ -53,3 +53,4 @@
 | ✅ | [Shiver](https://gamebanana.com/mods/585330) | 1.0.1 | |
 | ✅ | [Vs Owen](https://gamebanana.com/mods/590915) | | |
 | ✅ | [FNF Future Tone: Vs. Miku One-Shot](https://gamebanana.com/mods/593528) | | |
+| ✅ | [Bones n' Notes](https://gamebanana.com/mods/593677) | v1.0 | |
