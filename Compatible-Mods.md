@@ -54,3 +54,4 @@
 | ✅ | [Vs Owen](https://gamebanana.com/mods/590915) | | |
 | ✅ | [FNF Future Tone: Vs. Miku One-Shot](https://gamebanana.com/mods/593528) | | |
 | ✅ | [Bones n' Notes](https://gamebanana.com/mods/593677) | v1.0 | |
+| ✅ | [Playable Tankman DEMO](https://gamebanana.com/mods/545138) | 0.2.0 | |
