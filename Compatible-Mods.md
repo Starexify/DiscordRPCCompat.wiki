@@ -56,3 +56,4 @@
 | ✅ | [Bones n' Notes](https://gamebanana.com/mods/593677) | v1.0 | |
 | ✅ | [Playable Tankman DEMO](https://gamebanana.com/mods/545138) | 0.2.0 | |
 | ✅ | [Doki Doki Takeover! - BAD ENDING](https://gamebanana.com/mods/594282) | v1 | |
+| ✅ | [Chev](https://gamebanana.com/mods/594790) | | |
