@@ -55,5 +55,6 @@
 | ✅ | [FNF Future Tone: Vs. Miku One-Shot](https://gamebanana.com/mods/593528) | | |
 | ✅ | [Bones n' Notes](https://gamebanana.com/mods/593677) | v1.0 | |
 | ✅ | [Playable Tankman DEMO](https://gamebanana.com/mods/545138) | 0.2.0 | |
-| ✅ | [Doki Doki Takeover! - BAD ENDING](https://gamebanana.com/mods/594282) | v1 | |
+| ✅ | [Doki Doki Takeover! - BAD ENDING](https://gamebanana.com/mods/594717) | v1 | |
+| ✅ | [Vs HarveyzStuff](https://gamebanana.com/mods/594282) | 1.0 | |
 | ✅ | [Chev](https://gamebanana.com/mods/594790) | | |
