@@ -58,3 +58,4 @@
 | ✅ | [Doki Doki Takeover! - BAD ENDING](https://gamebanana.com/mods/594717) | v1 | |
 | ✅ | [Vs HarveyzStuff](https://gamebanana.com/mods/594282) | 1.0 | |
 | ✅ | [Chev](https://gamebanana.com/mods/594790) | | |
+| ✅ | [Feelin' Good (vs. Feels)](https://gamebanana.com/mods/406331) | VERSION 1.0 | |
