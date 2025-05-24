@@ -10,7 +10,6 @@
 | ✅ | [IRN BRU](https://gamebanana.com/mods/574098) | | |
 | ✅ | [QT: Rewired](https://gamebanana.com/mods/566597) | 1.1.0 | |
 | ✅ | [DOYLIAH](https://gamebanana.com/mods/546091) | 0.1.1 | |
-| ✅ | [Doki Doki Takeover Plus](https://gamebanana.com/mods/513366) | v4.1 | |
 | ✅ | [FNF Gooey Mix](https://gamebanana.com/mods/564105) | 1.1.1 | |
 | 🟡 | [Indie Cross](https://gamebanana.com/mods/562444) | V1.5 | |
 | ✅ | [PTR X FNF - I SCREAM!](https://gamebanana.com/mods/560777) | v1.0.2 | |
