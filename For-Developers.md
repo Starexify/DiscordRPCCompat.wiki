@@ -1,11 +1,21 @@
-### Info
-If you want to add this mod in your V-Slice mod project, you can simply add in this Module event: [onSongLoaded()](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/modding/module/Module.hx#L106)
-This snippet:
+## Discord RPC Compatibility Guide
+
+### Integration Instructions
+To add Discord RPC compatibility to your V-Slice mod project, implement the following code in your **ScriptedSong's** `onSongLoaded()` event using:
+
 ```haxe
 PlayState.instance.discordRPCAlbum = "https://github.com/Starexify/DiscordRPCCompat/blob/assets/album-covers/" + PlayState.instance.currentChart.album + ".png?raw=true";
 PlayState.instance.discordRPCIcon = "https://github.com/Starexify/DiscordRPCCompat/blob/assets/icons/" + PlayState.instance.currentChart.characters.opponent + ".png?raw=true";
 ```
-_Note: If you want another URL for the album and icon, you can just give your own instead._
+
+## Custom Asset URLs
+
+If you prefer to host your own assets, simply replace the base URLs:
+
+```haxe
+PlayState.instance.discordRPCAlbum = "https://your-domain.com/album-covers/" + PlayState.instance.currentChart.album + ".png";
+PlayState.instance.discordRPCIcon = "https://your-domain.com/icons/" + PlayState.instance.currentChart.characters.opponent + ".png";
+```
 
 ## ⚠️ Important
-If you want your mod to be added in the mod's compatibility list you can open an issue for that with the mod name and I will add them!
+Want your mod featured in the official compatibility list? Open an issue on the repository with your mod name and it will be added to help other users discover Discord RPC-compatible mods!
