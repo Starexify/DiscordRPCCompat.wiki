@@ -17,5 +17,5 @@ PlayState.instance.discordRPCAlbum = "https://your-domain.com/album-covers/" + P
 PlayState.instance.discordRPCIcon = "https://your-domain.com/icons/" + PlayState.instance.currentChart.characters.opponent + ".png";
 ```
 
-## ⚠️ Important
+## ⚠️ Mod Compatibility List
 Want your mod featured in the official compatibility list? Open an issue on the repository with your mod name and it will be added to help other users discover Discord RPC-compatible mods!
