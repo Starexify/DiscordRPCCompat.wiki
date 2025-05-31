@@ -10,9 +10,10 @@ PlayState.instance.discordRPCIcon = "https://github.com/Starexify/DiscordRPCComp
 
 ### Implementation Details
 
-- **Location**: This code should be placed within a ScriptedSong event handler, specifically in either the [`onCreate()`](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/play/song/Song.hx#L661) or [`onSongLoaded()`](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/play/song/Song.hx#L627) event
-- **Customization**: You can replace the GitHub URLs with your own hosting solution if preferred such as [Neocities](https://neocities.org)
-- **Dynamic Assets**: The code automatically pulls album covers and character icons based on your chart data
+- **Event Options**: Use either [`onCreate()`](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/play/song/Song.hx#L661) or [`onSongLoaded()`](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/play/song/Song.hx#L627) - both work for this implementation
+- **Hosting Options**: Replace GitHub URLs with your preferred hosting solution (e.g., [Neocities](https://neocities.org), your own server, or any CDN)
+- **Asset Management**: The system dynamically fetches album covers and character icons using your chart's metadata
+
 
 ## Custom Asset URLs
 
