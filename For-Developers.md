@@ -11,6 +11,7 @@ PlayState.instance.discordRPCIcon = "https://github.com/Starexify/DiscordRPCComp
 ### Implementation Details
 
 - **Event Options**: Use either [`onCreate()`](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/play/song/Song.hx#L661) or [`onSongLoaded()`](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/play/song/Song.hx#L627) - both work for this implementation
+- **Scripted Class Options**: Use either [`ScriptedSong`](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/play/song/ScriptedSong.hx) or [`ScriptedStage`](https://github.com/FunkinCrew/Funkin/blob/main/source/funkin/play/stage/ScriptedStage.hx) - both work for this method of implementation, but recommended would be to use `ScriptedSong` !
 
 ## Custom Asset Hosting
 If you prefer to host your own assets, simply replace the base URLs:
