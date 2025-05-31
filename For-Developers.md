@@ -14,7 +14,6 @@ PlayState.instance.discordRPCIcon = "https://github.com/Starexify/DiscordRPCComp
 - **Customization**: You can replace the GitHub URLs with your own hosting solution if preferred such as [Neocities](https://neocities.org)
 - **Dynamic Assets**: The code automatically pulls album covers and character icons based on your chart data
 
-
 ## Custom Asset URLs
 
 If you prefer to host your own assets, simply replace the base URLs:
