@@ -14,15 +14,18 @@ PlayState.instance.discordRPCIcon = "https://github.com/Starexify/DiscordRPCComp
 - **Hosting Options**: Replace GitHub URLs with your preferred hosting solution (e.g., [Neocities](https://neocities.org), your own server, or any CDN)
 - **Asset Management**: The system dynamically fetches album covers and character icons using your chart's metadata
 
-
-## Custom Asset URLs
-
+## Custom Asset Hosting
 If you prefer to host your own assets, simply replace the base URLs:
 
 ```haxe
 PlayState.instance.discordRPCAlbum = "https://your-domain.com/album-covers/" + PlayState.instance.currentChart.album + ".png";
 PlayState.instance.discordRPCIcon = "https://your-domain.com/icons/" + PlayState.instance.currentChart.characters.opponent + ".png";
 ```
+
+### Recommended Hosting Services
+- **Free Options**: [Neocities](https://neocities.org), GitHub Pages, GitLab Pages
+- **CDN Solutions**: Cloudflare, jsDelivr (for GitHub repos)
+- **Cloud Storage**: Google Drive, Dropbox (ensure direct links)
 
 ## ⚠️ Mod Compatibility List
 Want your mod featured in the official compatibility list? Open an issue on the repository with your mod name and it will be added to help other users discover Discord RPC-compatible mods!
