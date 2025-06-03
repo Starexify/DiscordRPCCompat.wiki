@@ -58,3 +58,4 @@
 | ✅ | [Chev](https://gamebanana.com/mods/594790) | | |
 | ✅ | [Feelin' Good (vs. Feels)](https://gamebanana.com/mods/406331) | VERSION 1.0 | |
 | ✅ | [literally every fnf mod 2025 remake ever](https://gamebanana.com/mods/596407) | 1 | |
+| ✅ | [Vs Rubi](https://gamebanana.com/mods/598374) | | |
